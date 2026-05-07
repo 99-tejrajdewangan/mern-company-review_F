@@ -40,8 +40,8 @@ A modern, responsive web application for discovering, reviewing, and rating comp
 Follow these steps to run the frontend locally in development mode.
 
 1. Clone the repository
-git clone https://github.com/your-username/review-rate-frontend.git
-cd review-rate-frontend
+git clone https://github.com/99-tejrajdewangan/mern-company-review_F.git
+cd mern-company-review_F
 
 2. Install dependencies
 npm install
